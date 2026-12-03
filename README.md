@@ -1,1 +1,1 @@
-Set up the README
+Set up the README for CLA assistant
